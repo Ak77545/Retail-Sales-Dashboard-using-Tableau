@@ -1,0 +1,31 @@
+﻿sale_id,sale_date,customer_id,customer_name,city,product_id,product_name,category,quantity,selling_price
+1,02-07-2026,1,Kiran,Chennai,1,Tablet,Electronics,1,22000
+2,05-07-2026,2,Nisha,Pune,2,Smartwatch,Electronics,2,4500
+3,09-07-2026,3,Siddharth,Bangalore,3,Bluetooth Speaker,Electronics,1,3200
+4,12-07-2026,4,Kavya,Coimbatore,4,USB-C Hub,Accessories,3,1200
+5,16-07-2026,5,Deepak,Mumbai,5,Laptop Stand,Accessories,2,950
+6,20-07-2026,6,Aishwarya,Hyderabad,6,Webcam,Electronics,1,2800
+7,24-07-2026,7,Vikram,Delhi,7,Desk Lamp,Furniture,2,1600
+8,29-07-2026,8,Lakshmi,Madurai,8,Filing Cabinet,Furniture,1,8500
+9,03-08-2026,9,Arjun,Kochi,9,Mouse Pad,Accessories,4,450
+10,07-08-2026,10,Pooja,Chennai,10,Coffee Table,Furniture,1,6200
+11,11-08-2026,1,Kiran,Chennai,2,Smartwatch,Electronics,1,4500
+12,15-08-2026,2,Nisha,Pune,4,USB-C Hub,Accessories,2,1200
+13,19-08-2026,3,Siddharth,Bangalore,6,Webcam,Electronics,3,2800
+14,23-08-2026,4,Kavya,Coimbatore,8,Filing Cabinet,Furniture,1,8500
+15,27-08-2026,5,Deepak,Mumbai,10,Coffee Table,Furniture,2,6200
+16,02-09-2026,6,Aishwarya,Hyderabad,1,Tablet,Electronics,2,22000
+17,06-09-2026,7,Vikram,Delhi,3,Bluetooth Speaker,Electronics,1,3200
+18,10-09-2026,8,Lakshmi,Madurai,5,Laptop Stand,Accessories,3,950
+19,14-09-2026,9,Arjun,Kochi,7,Desk Lamp,Furniture,2,1600
+20,18-09-2026,10,Pooja,Chennai,9,Mouse Pad,Accessories,5,450
+21,22-09-2026,1,Kiran,Chennai,3,Bluetooth Speaker,Electronics,2,3200
+22,26-09-2026,2,Nisha,Pune,5,Laptop Stand,Accessories,1,950
+23,01-10-2026,3,Siddharth,Bangalore,7,Desk Lamp,Furniture,4,1600
+24,05-10-2026,4,Kavya,Coimbatore,9,Mouse Pad,Accessories,3,450
+25,09-10-2026,5,Deepak,Mumbai,1,Tablet,Electronics,1,22000
+26,14-10-2026,6,Aishwarya,Hyderabad,4,USB-C Hub,Accessories,2,1200
+27,18-10-2026,7,Vikram,Delhi,6,Webcam,Electronics,1,2800
+28,22-10-2026,8,Lakshmi,Madurai,8,Filing Cabinet,Furniture,2,8500
+29,26-10-2026,9,Arjun,Kochi,10,Coffee Table,Furniture,1,6200
+30,30-10-2026,10,Pooja,Chennai,2,Smartwatch,Electronics,3,4500
